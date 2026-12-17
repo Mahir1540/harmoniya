@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harmoniya — Şirniyyat və Çərəz Aləmi</title>
+
+<meta name="description" content="Harmoniya — lüks çərəzlər, quru meyvələr, şirniyyatlar, sifarişli tortlar və əl işi hədiyyə qutuları. Biləcəri və M.Əcəmi. Sifariş: 077 311 38 55">
+<meta property="og:title" content="Harmoniya — Şirniyyat və Çərəz Aləmi">
+<meta property="og:image" content="img/box-octagon-lokum.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0f0d0b;--bg2:#16120e;--card:#1c1712;--line:#352b20;
+  --gold:#c9a45c;--gold2:#e6c98a;--text:#f3ece0;--muted:#b3a594;
+  --cream:#f7f1e6;--brown:#2b2118;
+  --serif:"Cormorant Garamond",Georgia,serif;--sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body.lock{overflow:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.12}
+.eyebrow{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:15px;transition:.2s;border:1px solid var(--gold);font-family:var(--sans)}
+.btn svg{width:18px;height:18px;flex-shrink:0}
+.btn-gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a140d;border-color:transparent}
+.btn-gold:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-line{color:var(--gold2);background:rgba(0,0,0,.2)}
+.btn-line:hover{background:rgba(201,164,92,.12)}
+.btn-wa{background:#25D366;color:#fff;border-color:transparent}
+.btn-wa:hover{filter:brightness(1.06)}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s;border-bottom:1px solid transparent}
+header.solid{background:rgba(15,13,11,.92);backdrop-filter:blur(12px);border-color:var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand svg{width:40px;height:40px;color:var(--gold)}
+.brand b{font-family:var(--serif);font-size:24px;letter-spacing:.14em;color:var(--gold2);font-weight:600;display:block;line-height:1.1}
+.brand small{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+.menu{display:flex;gap:26px;font-size:14px;color:#d9cfc1}
+.menu a:hover{color:var(--gold2)}
+.nav-r{display:flex;align-items:center;gap:10px}
+.cart-btn{position:relative;width:46px;height:46px;border-radius:50%;border:1px solid var(--gold);background:rgba(0,0,0,.3);color:var(--gold2);display:grid;place-items:center}
+.cart-btn svg{width:22px;height:22px}
+.cart-btn .count{position:absolute;top:-4px;right:-4px;min-width:20px;height:20px;padding:0 5px;border-radius:999px;background:var(--gold2);color:#1a140d;font-size:12px;font-weight:700;display:grid;place-items:center;transform:scale(0);transition:.25s}
+.cart-btn .count.show{transform:scale(1)}
+.cart-btn.bump{animation:bump .4s}
+@keyframes bump{50%{transform:scale(1.18)}}
+.burger{display:none;background:none;border:0;color:var(--gold2)}
+.burger svg{width:28px;height:28px}
+.nav .call{padding:11px 18px;font-size:14px}
+@media(max-width:960px){
+  .menu{display:none;position:absolute;top:72px;left:0;right:0;flex-direction:column;gap:0;background:var(--bg2);border-bottom:1px solid var(--line)}
+  .menu.open{display:flex}
+  .menu a{padding:16px 20px;border-top:1px solid var(--line)}
+  .nav .call{display:none}.burger{display:block}
+}
+
+/* hero */
+.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url(img/box-octagon-lokum.jpg) center/cover;transform:scale(1.08);animation:kb 22s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.18) translate(-2%,-2%)}}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(15,13,11,.96) 0%,rgba(15,13,11,.82) 45%,rgba(15,13,11,.35) 100%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.hero .wrap{position:relative;z-index:2;padding-top:90px;padding-bottom:60px;width:100%}
+.hero h1{font-size:clamp(44px,7vw,88px);margin:18px 0 22px;max-width:760px}
+.hero h1 em{color:var(--gold2)}
+.hero p{font-size:clamp(16px,1.6vw,19px);color:#d9cfc1;max-width:540px}
+.hero .actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.stats{display:flex;flex-wrap:wrap;gap:44px;margin-top:56px}
+.stats b{display:block;font-family:var(--serif);font-size:42px;color:var(--gold2);line-height:1}
+.stats span{font-size:13px;color:var(--muted)}
+@media(max-width:700px){
+  .hero::before{background:linear-gradient(0deg,rgba(15,13,11,1) 0%,rgba(15,13,11,.85) 55%,rgba(15,13,11,.55) 100%)}
+  .hero{align-items:flex-end}
+  .stats{gap:28px}
+}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2);overflow:hidden;padding:18px 0}
+.marquee .track{display:flex;gap:50px;width:max-content;animation:mq 30s linear infinite;font-family:var(--serif);font-size:26px;color:var(--gold2);white-space:nowrap}
+.marquee .track span::after{content:"✦";margin-left:50px;color:var(--gold);font-size:16px;vertical-align:middle}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+section{padding:96px 0}
+.head{text-align:center;max-width:680px;margin:0 auto 46px}
+.head h2{font-size:clamp(34px,4.8vw,54px);margin:12px 0 14px}
+.head p{color:var(--muted)}
+
+/* categories */
+.cats{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.catc{position:relative;aspect-ratio:3/4;border-radius:20px;overflow:hidden;border:1px solid var(--line);text-align:left;background:#000;color:var(--text);padding:0}
+.catc img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease;opacity:.85}
+.catc:hover img{transform:scale(1.08);opacity:1}
+.catc::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.85),transparent 55%)}
+.catc div{position:absolute;left:18px;right:18px;bottom:16px;z-index:1}
+.catc h3{font-size:24px;color:#fff}
+.catc span{font-size:13px;color:var(--gold2)}
+@media(max-width:960px){.cats{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.cats{grid-template-columns:repeat(2,1fr)}.catc h3{font-size:20px}}
+
+/* catalog */
+.catalog{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.toolbar{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:30px}
+.filters{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.filters::-webkit-scrollbar{display:none}
+.filters button{white-space:nowrap;padding:10px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:14px;transition:.2s}
+.filters button:hover{border-color:var(--gold)}
+.filters button.on{background:var(--gold2);color:#1a140d;border-color:var(--gold2);font-weight:600}
+.search{position:relative;flex:0 1 280px}
+.search input{width:100%;padding:11px 16px 11px 40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--text);font:inherit;font-size:14px}
+.search input:focus{outline:none;border-color:var(--gold)}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pc{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+.pc:hover{border-color:rgba(201,164,92,.6);transform:translateY(-4px);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.pc .ph{position:relative;aspect-ratio:1;overflow:hidden;background:#000}
+.pc .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.pc:hover .ph img{transform:scale(1.07)}
+.pc .tag{position:absolute;top:12px;left:12px;background:rgba(15,13,11,.82);border:1px solid var(--gold);color:var(--gold2);font-size:11px;letter-spacing:.08em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+.pc .bd{padding:16px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pc h3{font-size:22px}
+.pc p{font-size:13.5px;color:var(--muted);flex:1}
+.pc .price{font-size:13px;color:var(--gold2);display:flex;align-items:center;gap:6px;margin:4px 0 8px}
+.pc .row{display:flex;gap:8px;align-items:center}
+.qty{display:flex;align-items:center;border:1px solid var(--line);border-radius:999px;overflow:hidden;flex-shrink:0}
+.qty button{width:32px;height:38px;background:none;border:0;color:var(--gold2);font-size:18px}
+.qty button:hover{background:rgba(201,164,92,.12)}
+.qty span{min-width:50px;text-align:center;font-size:13px}
+.add{flex:1;padding:10px 12px;border-radius:999px;border:0;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a140d;font-weight:600;font-size:13.5px;transition:.2s}
+.add:hover{filter:brightness(1.08)}
+.add.ok{background:#3f8f5a;color:#fff}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+@media(max-width:1060px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:760px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.pc h3{font-size:18px}.pc p{display:none}.pc .row{flex-direction:column;align-items:stretch}.qty{justify-content:space-between}.search{flex:1 1 100%}}
+
+/* gift split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.split h2{font-size:clamp(34px,4.8vw,54px);margin:12px 0 18px}
+.split p{color:var(--muted);margin-bottom:22px}
+.list{list-style:none;display:grid;gap:12px;margin-bottom:30px}
+.list li{display:flex;gap:12px}
+.list li::before{content:"✦";color:var(--gold)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:14px;aspect-ratio:1}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px;border:1px solid var(--line)}
+.mosaic img:first-child{grid-row:span 2}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:36px}}
+
+/* gallery */
+.light{background:var(--cream);color:var(--brown)}
+.light .head p{color:#6f5f4e}.light .eyebrow{color:#9a7432}
+.masonry{columns:4 240px;column-gap:16px}
+.masonry figure{break-inside:avoid;margin-bottom:16px;border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in;box-shadow:0 10px 30px rgba(80,55,20,.12)}
+.masonry img{width:100%;transition:transform .6s}
+.masonry figure:hover img{transform:scale(1.05)}
+.masonry figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(0deg,rgba(0,0,0,.7),transparent);color:#fff;font-family:var(--serif);font-size:20px;opacity:0;transition:.3s}
+.masonry figure:hover figcaption{opacity:1}
+.occ{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:36px 0 0}
+.occ span{padding:8px 16px;border-radius:999px;background:#fff;border:1px solid #eadfcb;font-size:14px}
+.cta-band{margin-top:40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;background:var(--brown);color:var(--cream);border-radius:22px;padding:32px 36px}
+.cta-band h3{font-size:30px}.cta-band p{color:#cbbba5}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why div{padding:28px 24px;border:1px solid var(--line);border-radius:18px;background:var(--card)}
+.why .ic{font-size:26px;margin-bottom:12px}
+.why b{display:block;font-family:var(--serif);font-size:24px;color:var(--gold2);margin-bottom:6px}
+.why span{font-size:14px;color:var(--muted)}
+@media(max-width:900px){.why{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.why{grid-template-columns:1fr}}
+
+/* branches */
+.store{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);margin-bottom:24px}
+.store img{width:100%;aspect-ratio:21/9;object-fit:cover}
+.store div{position:absolute;left:28px;bottom:24px;font-family:var(--serif);font-size:clamp(22px,3vw,34px);text-shadow:0 2px 20px #000}
+.branches{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.br{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:30px}
+.br h3{font-size:30px;margin:6px 0 8px}
+.br p{color:var(--muted);margin-bottom:20px}
+.br .r{display:flex;flex-wrap:wrap;gap:10px}
+.br .btn{padding:10px 18px;font-size:14px}
+@media(max-width:700px){.branches{grid-template-columns:1fr}.store img{aspect-ratio:16/10}}
+
+footer{padding:56px 0 30px;border-top:1px solid var(--line);background:var(--bg2)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:30px}
+.foot p{color:var(--muted);font-size:14px;margin-top:12px;max-width:320px}
+.foot h4{font-family:var(--serif);font-size:20px;color:var(--gold2);margin-bottom:10px;font-weight:600}
+.foot ul{list-style:none;display:grid;gap:6px;font-size:14px;color:var(--muted)}
+.foot a:hover{color:var(--gold2)}
+.copy{margin-top:40px;padding-top:20px;border-top:1px solid var(--line);font-size:13px;color:#7d7064;text-align:center}
+
+/* drawer */
+.overlay{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:80;opacity:0;pointer-events:none;transition:.3s}
+.overlay.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg2);border-left:1px solid var(--line);z-index:90;transform:translateX(100%);transition:transform .35s ease;display:flex;flex-direction:column}
+.drawer.open{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;border-bottom:1px solid var(--line)}
+.dh h3{font-size:28px}
+.x{background:none;border:0;color:var(--muted);font-size:30px;line-height:1}
+.db{flex:1;overflow-y:auto;padding:18px 22px}
+.ci{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.ci img{width:62px;height:62px;border-radius:12px;object-fit:cover}
+.ci .t{flex:1;min-width:0}
+.ci .t b{display:block;font-size:14px;font-weight:600}
+.ci .t small{color:var(--muted);font-size:12px}
+.ci .rm{background:none;border:0;color:var(--muted);font-size:20px}
+.ci .rm:hover{color:#e57373}
+.cart-empty{text-align:center;color:var(--muted);padding:50px 10px}
+.cart-empty div{font-size:46px;margin-bottom:10px}
+.df{padding:18px 22px;border-top:1px solid var(--line);display:grid;gap:10px}
+.df .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.df input,.df select,.df textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 12px;color:var(--text);font:inherit;font-size:14px}
+.df input:focus,.df select:focus,.df textarea:focus{outline:none;border-color:var(--gold)}
+.df textarea{min-height:60px;resize:vertical}
+.df .hint{font-size:12px;color:var(--muted);text-align:center}
+.df .err{border-color:#e57373!important}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:100;background:rgba(10,8,6,.95);display:none;align-items:center;justify-content:center;flex-direction:column;gap:18px;padding:20px}
+.lb.open{display:flex}
+.lb img{max-width:min(900px,100%);max-height:72vh;border-radius:14px}
+.lb .cap{font-family:var(--serif);font-size:26px;color:var(--gold2)}
+.lb .nav-b{position:absolute;top:50%;transform:translateY(-50%);width:50px;height:50px;border-radius:50%;border:1px solid var(--gold);background:rgba(0,0,0,.5);color:var(--gold2);font-size:22px}
+.lb .prev{left:16px}.lb .next{right:16px}
+.lb .x{position:absolute;top:14px;right:20px;color:#fff;font-size:40px}
+
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,120px);background:var(--card);border:1px solid var(--gold);color:var(--text);padding:12px 20px;border-radius:999px;z-index:110;transition:.35s;font-size:14px;box-shadow:0 10px 30px rgba(0,0,0,.5);white-space:nowrap}
+.toast.show{transform:translate(-50%,0)}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:.2s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="logo" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="50" cy="50" r="46"/><g id="pt"><circle cx="50" cy="30" r="20"/><circle cx="50" cy="70" r="20"/><circle cx="30" cy="50" r="20"/><circle cx="70" cy="50" r="20"/></g><use href="#pt" transform="rotate(45 50 50)"/><circle cx="50" cy="50" r="6"/></g></symbol>
+  <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.23-9.43 9.44-9.43a9.38 9.38 0 0 1 9.43 9.44c0 5.2-4.24 9.43-9.44 9.43zm8.03-17.47A11.3 11.3 0 0 0 12.05.7C5.8.7.7 5.79.7 12.05c0 2 .52 3.95 1.52 5.67L.6 23.4l5.82-1.53a11.3 11.3 0 0 0 5.62 1.43h.01c6.26 0 11.35-5.1 11.35-11.35 0-3.03-1.18-5.88-3.32-8.02z"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+  <symbol id="phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="bag" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1.2 12.1a1 1 0 0 1-1 .9H7.2a1 1 0 0 1-1-.9z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/></g></symbol>
+  <symbol id="search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></g></symbol>
+</defs></svg>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#" class="brand" aria-label="Harmoniya"><svg><use href="#logo"/></svg><div><b>HARMONİYA</b><small>Şirniyyat · Çərəz aləmi</small></div></a>
+    <nav class="menu" id="menu">
+      <a href="#kateqoriyalar">Kateqoriyalar</a><a href="#katalog">Məhsullar</a><a href="#qutular">Hədiyyə qutuları</a><a href="#tortlar">Tortlar</a><a href="#filiallar">Filiallar</a>
+    </nav>
+    <div class="nav-r">
+      <a class="btn btn-gold call" href="tel:+994773113855"><svg><use href="#phone"/></svg>077 311 38 55</a>
+      <button class="cart-btn" id="cartBtn" aria-label="Sifariş siyahısı"><svg><use href="#bag"/></svg><span class="count" id="cartCount">0</span></button>
+      <button class="burger" id="burger" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <span class="eyebrow">Sağlam qida mağazası · Bakı</span>
+    <h1>Şirniyyat və <em>çərəz aləmi</em></h1>
+    <p>Lüks çərəzlər, təbii quru meyvələr, ənənəvi şirniyyatlar, sifarişlə tortlar və əl işi taxta hədiyyə qutuları. Hər süfrəyə, hər bayrama.</p>
+    <div class="actions">
+      <a class="btn btn-gold" href="#katalog">Məhsullara bax</a>
+      <a class="btn btn-line" href="https://wa.me/994773113855" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp sifariş</a>
+    </div>
+    <div class="stats">
+      <div><b data-n="631">0</b><span>paylaşılan iş</span></div>
+      <div><b data-n="1500" data-plus>0</b><span>izləyici</span></div>
+      <div><b data-n="2">0</b><span>filial</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div class="track" id="mq"></div></div>
+
+<section id="kateqoriyalar">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Çeşidlərimiz</span><h2>Nə axtarırsınız?</h2><p>Kateqoriyanı seçin, məhsullar dərhal açılsın.</p></div>
+    <div class="cats" id="cats"></div>
+  </div>
+</section>
+
+<section id="katalog" class="catalog">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Kataloq</span><h2>Məhsullarımız</h2><p>Miqdarı seçin, siyahıya əlavə edin və sifarişi bir kliklə WhatsApp-a göndərin.</p></div>
+    <div class="toolbar">
+      <div class="filters" id="filters"></div>
+      <label class="search"><svg><use href="#search"/></svg><input id="q" type="search" placeholder="Məhsul axtar…"></label>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="qutular">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="eyebrow">Hədiyyəlik</span>
+      <h2>Əl işi taxta qutularda zövqlü hədiyyə</h2>
+      <p>Ad günü, elçilik, Novruz və ya korporativ hədiyyə: istədiyiniz çeşidlərlə qutunu biz dolduraq.</p>
+      <ul class="list">
+        <li>Ulduz, oktaqon, buta və kvadrat formalı oyma qutular</li>
+        <li>Harmoniya naxışlı qapaqlar, şüşə qapaqlı premium qutular</li>
+        <li>Çərəz, quru meyvə və lokumdan fərdi seçim</li>
+        <li>Şirkətlər üçün toplu sifariş</li>
+      </ul>
+      <button class="btn btn-gold" data-filter="qutu">Qutuları gör</button>
+    </div>
+    <div class="mosaic reveal">
+      <img src="img/box-star-nuts.jpg" alt="Ulduz formalı çərəz qutusu" loading="lazy">
+      <img src="img/box-carved-lokum.jpg" alt="Oyma qapaqlı lokum qutusu" loading="lazy">
+      <img src="img/box-glass-dried.jpg" alt="Şüşə qapaqlı quru meyvə qutusu" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section id="tortlar" class="light">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Sifarişlə hazırlanır</span><h2>Tortlar və işlərimizdən</h2><p>Hər münasibət üçün tort və hədiyyə qutusu. Şəkilə klikləyin, böyüdün və eyni dizaynı sifariş edin.</p></div>
+    <div class="masonry" id="gallery"></div>
+    <div class="occ"><span>🎈 Ad günü</span><span>🧸 Uşaq</span><span>💍 Toy / Nişan</span><span>👑 Yubiley</span><span>👶 Xoş gəldin</span><span>🌸 Xına / Elçilik</span><span>🎄 Bayram</span><span>🏢 Korporativ</span></div>
+    <div class="cta-band reveal">
+      <div><h3>Öz dizaynınız var?</h3><p>Şəkli WhatsApp-a göndərin, qiymət və hazırlanma müddətini deyək.</p></div>
+      <a class="btn btn-wa" href="https://wa.me/994773113855?text=Salam!%20Tort%20sifari%C5%9Fi%20verm%C9%99k%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Tort sifariş et</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap why">
+    <div class="reveal"><div class="ic">🌿</div><b>Təbii və təzə</b><span>Çeşidlər mütəmadi yenilənir, keyfiyyət ön planda.</span></div>
+    <div class="reveal"><div class="ic">🎂</div><b>Fərdi sifariş</b><span>Tort və qutular sizin istəyinizə görə hazırlanır.</span></div>
+    <div class="reveal"><div class="ic">🎁</div><b>Zərif qablaşdırma</b><span>Əl işi taxta qutular, hədiyyəyə hazır.</span></div>
+    <div class="reveal"><div class="ic">📍</div><b>İki filial</b><span>Biləcəri və M.Əcəmi: sizə yaxın olanı seçin.</span></div>
+  </div>
+</section>
+
+<section id="filiallar" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal"><span class="eyebrow">Bizə gəlin</span><h2>Filiallarımız</h2></div>
+    <div class="store reveal"><img src="img/storefront.jpg" alt="Harmoniya mağazası" loading="lazy"><div>Harmoniya Şirniyyat Evi</div></div>
+    <div class="branches">
+      <div class="br reveal"><span class="eyebrow">Filial 1</span><h3>Biləcəri</h3><p>Rəşid İsmayılov küçəsi 11D, Biləcəri, Bakı</p>
+        <div class="r"><a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Harmoniya+Şirniyyat+Rəşid+İsmayılov+11D+Biləcəri"><svg><use href="#pin"/></svg>Xəritədə aç</a><a class="btn btn-line" href="tel:+994125113855"><svg><use href="#phone"/></svg>012 511 38 55</a></div></div>
+      <div class="br reveal"><span class="eyebrow">Filial 2</span><h3>M.Əcəmi</h3><p>Yaşam Residence, M.Əcəmi, Bakı</p>
+        <div class="r"><a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Yaşam+Residence+Bakı"><svg><use href="#pin"/></svg>Xəritədə aç</a><a class="btn btn-line" href="tel:+994773113855"><svg><use href="#phone"/></svg>077 311 38 55</a></div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div><a href="#" class="brand"><svg><use href="#logo"/></svg><div><b>HARMONİYA</b><small>Şirniyyat · Çərəz aləmi</small></div></a><p>Sağlam qida mağazası. Luxury Nuts, Dried Fruits &amp; Sweets.</p></div>
+      <div><h4>Əlaqə</h4><ul><li><a href="tel:+994773113855">077 311 38 55</a></li><li><a href="tel:+994125113855">012 511 38 55</a></li><li><a href="https://wa.me/994773113855" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+      <div><h4>Sosial</h4><ul><li><a href="https://www.instagram.com/harmoniya.shirniyyat.cerez/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/@harmoniya_shirniyyat_" target="_blank" rel="noopener">TikTok</a></li></ul></div>
+      <div><h4>Bölmələr</h4><ul><li><a href="#katalog">Məhsullar</a></li><li><a href="#qutular">Hədiyyə qutuları</a></li><li><a href="#tortlar">Tortlar</a></li><li><a href="#filiallar">Filiallar</a></li></ul></div>
+    </div>
+    <div class="copy">© <span id="yr"></span> Harmoniya. Bütün hüquqlar qorunur.</div>
+  </div>
+</footer>
+
+<!-- Sifariş siyahısı -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Sifariş siyahısı">
+  <div class="dh"><h3>Sifariş siyahısı</h3><button class="x" id="closeCart" aria-label="Bağla">×</button></div>
+  <div class="db" id="cartItems"></div>
+  <div class="df" id="cartForm">
+    <div class="two"><input id="cName" placeholder="Adınız"><input id="cTel" type="tel" placeholder="Telefon"></div>
+    <div class="two"><select id="cBranch"><option>Biləcəri</option><option>M.Əcəmi</option><option>Çatdırılma</option></select><input id="cDate" type="date" aria-label="Tarix"></div>
+    <textarea id="cNote" placeholder="Qeyd (məs: tortun üzərinə yazı, ünvan)"></textarea>
+    <a class="btn btn-wa" id="sendWa" href="https://wa.me/994773113855" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp ilə göndər</a>
+    <div class="hint">Qiymət və hazırlıq vaxtı WhatsApp-da dəqiqləşdirilir.</div>
+  </div>
+</aside>
+
+<div class="lb" id="lb">
+  <button class="x" id="lbClose" aria-label="Bağla">×</button>
+  <button class="nav-b prev" id="lbPrev" aria-label="Əvvəlki">‹</button>
+  <img id="lbImg" alt="">
+  <div class="cap" id="lbCap"></div>
+  <a class="btn btn-wa" id="lbOrder" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Bu dizaynda sifariş</a>
+  <button class="nav-b next" id="lbNext" aria-label="Növbəti">›</button>
+</div>
+
+<div class="toast" id="toast"></div>
+<a class="wa-float" href="https://wa.me/994773113855" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script src="products.js"></script>
+<script>
+(() => {
+  const WA = '994773113855';
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const fmt = (n, u) => (Number.isInteger(n) ? n : n.toFixed(1).replace('.', ',')) + ' ' + u;
+  const byId = Object.fromEntries(PRODUCTS.map(p => [p.id, p]));
+
+  $('#yr').textContent = new Date().getFullYear();
+
+  // header + menu
+  const hdr = $('#hdr');
+  const onScroll = () => hdr.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  $('#burger').onclick = () => $('#menu').classList.toggle('open');
+  document.querySelectorAll('#menu a').forEach(a => a.onclick = () => $('#menu').classList.remove('open'));
+
+  // marquee
+  const words = ['Çərəz aləmi','Şirniyyat aləmi','Sifarişli tortlar','Hədiyyə qutuları','Quru meyvələr','Novruz xonçaları'];
+  $('#mq').innerHTML = [...words, ...words].map(w => `<span>${w}</span>`).join('');
+
+  // categories
+  $('#cats').innerHTML = CATEGORIES.map(c => {
+    const n = PRODUCTS.filter(p => p.cat === c.id).length;
+    return `<button class="catc reveal" data-filter="${c.id}"><img src="${c.img}" alt="${esc(c.name)}" loading="lazy"><div><h3>${esc(c.name)}</h3><span>${n} məhsul →</span></div></button>`;
+  }).join('');
+
+  // catalog
+  let filter = 'all', query = '';
+  const qty = {};
+  $('#filters').innerHTML = [{id:'all',name:'Hamısı'}, ...CATEGORIES].map(c =>
+    `<button data-f="${c.id}" class="${c.id==='all'?'on':''}">${esc(c.name)}</button>`).join('');
+  const setFilter = f => {
+    filter = f;
+    document.querySelectorAll('#filters button').forEach(b => b.classList.toggle('on', b.dataset.f === f));
+    render();
+  };
+  $('#filters').onclick = e => { const b = e.target.closest('button'); if (b) setFilter(b.dataset.f); };
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-filter]');
+    if (!b) return;
+    setFilter(b.dataset.filter);
+    $('#katalog').scrollIntoView({behavior:'smooth'});
+  });
+  $('#q').oninput = e => { query = e.target.value.trim().toLocaleLowerCase('az'); render(); };
+
+  function render() {
+    const list = PRODUCTS.filter(p => (filter === 'all' || p.cat === filter) &&
+      (!query || (p.name + ' ' + p.desc).toLocaleLowerCase('az').includes(query)));
+    $('#grid').innerHTML = list.length ? list.map(p => {
+      const q = qty[p.id] ?? p.step;
+      const price = p.price ? `${p.price} AZN / ${p.unit}` : 'Qiymət üçün yazın';
+      return `<article class="pc" data-id="${p.id}">
+        <div class="ph"><img src="${p.img}" alt="${esc(p.name)}" loading="lazy">${p.tag ? `<span class="tag">${esc(p.tag)}</span>` : ''}</div>
+        <div class="bd"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p>
+          <div class="price">💬 ${price}</div>
+          <div class="row"><div class="qty"><button data-a="dec" aria-label="Azalt">−</button><span>${fmt(q, p.unit)}</span><button data-a="inc" aria-label="Artır">+</button></div>
+          <button class="add" data-a="add">Siyahıya əlavə et</button></div>
+        </div></article>`;
+    }).join('') : '<div class="empty">Heç nə tapılmadı. Başqa söz yoxlayın.</div>';
+  }
+  $('#grid').onclick = e => {
+    const b = e.target.closest('button[data-a]'); if (!b) return;
+    const card = b.closest('.pc'), p = byId[card.dataset.id];
+    let q = qty[p.id] ?? p.step;
+    if (b.dataset.a === 'inc') q = +(q + p.step).toFixed(2);
+    if (b.dataset.a === 'dec') q = Math.max(p.step, +(q - p.step).toFixed(2));
+    qty[p.id] = q;
+    if (b.dataset.a === 'add') {
+      cart[p.id] = +((cart[p.id] || 0) + q).toFixed(2);
+      save(); b.textContent = '✓ Əlavə edildi'; b.classList.add('ok');
+      setTimeout(() => { b.textContent = 'Siyahıya əlavə et'; b.classList.remove('ok'); }, 1300);
+      toast(`${p.name} (${fmt(q, p.unit)}) siyahıya əlavə edildi`);
+      const cb = $('#cartBtn'); cb.classList.remove('bump'); void cb.offsetWidth; cb.classList.add('bump');
+    } else card.querySelector('.qty span').textContent = fmt(q, p.unit);
+  };
+  render();
+
+  // cart
+  let cart = {};
+  try { cart = JSON.parse(localStorage.getItem('harmoniya_cart')) || {}; } catch {}
+  for (const id in cart) if (!byId[id]) delete cart[id];
+  function save() { try { localStorage.setItem('harmoniya_cart', JSON.stringify(cart)); } catch {} drawCart(); }
+  function drawCart() {
+    const ids = Object.keys(cart);
+    const c = $('#cartCount'); c.textContent = ids.length; c.classList.toggle('show', ids.length > 0);
+    $('#cartItems').innerHTML = ids.length ? ids.map(id => { const p = byId[id];
+      return `<div class="ci"><img src="${p.img}" alt=""><div class="t"><b>${esc(p.name)}</b><small>${fmt(cart[id], p.unit)}</small></div>
+        <div class="qty"><button data-c="dec" data-id="${id}">−</button><button data-c="inc" data-id="${id}">+</button></div>
+        <button class="rm" data-c="rm" data-id="${id}" aria-label="Sil">🗑</button></div>`; }).join('')
+      : '<div class="cart-empty"><div>🛍️</div>Siyahı boşdur.<br>Kataloqdan məhsul əlavə edin.</div>';
+    $('#cartForm').style.display = ids.length ? '' : 'none';
+  }
+  $('#cartItems').onclick = e => {
+    const b = e.target.closest('button[data-c]'); if (!b) return;
+    const id = b.dataset.id, p = byId[id];
+    if (b.dataset.c === 'rm') delete cart[id];
+    if (b.dataset.c === 'inc') cart[id] = +(cart[id] + p.step).toFixed(2);
+    if (b.dataset.c === 'dec') { cart[id] = +(cart[id] - p.step).toFixed(2); if (cart[id] <= 0) delete cart[id]; }
+    save();
+  };
+  const openCart = o => { $('#drawer').classList.toggle('open', o); $('#overlay').classList.toggle('open', o); document.body.classList.toggle('lock', o); };
+  $('#cartBtn').onclick = () => openCart(true);
+  $('#closeCart').onclick = $('#overlay').onclick = () => openCart(false);
+  $('#sendWa').onclick = e => {
+    const name = $('#cName'), tel = $('#cTel');
+    [name, tel].forEach(i => i.classList.toggle('err', !i.value.trim()));
+    if (!name.value.trim() || !tel.value.trim()) { e.preventDefault(); toast('Zəhmət olmasa ad və telefon yazın'); return; }
+    const lines = ['Salam! Saytdan sifariş:', '',
+      ...Object.keys(cart).map((id, i) => `${i + 1}. ${byId[id].name} — ${fmt(cart[id], byId[id].unit)}`), '',
+      'Ad: ' + name.value.trim(), 'Telefon: ' + tel.value.trim(), 'Filial: ' + $('#cBranch').value];
+    if ($('#cDate').value) lines.push('Tarix: ' + $('#cDate').value);
+    if ($('#cNote').value.trim()) lines.push('Qeyd: ' + $('#cNote').value.trim());
+    e.currentTarget.href = `https://wa.me/${WA}?text=` + encodeURIComponent(lines.join('\n'));
+  };
+  drawCart();
+
+  // gallery + lightbox
+  $('#gallery').innerHTML = GALLERY.map((g, i) =>
+    `<figure class="reveal" data-i="${i}"><img src="${g.img}" alt="${esc(g.title)}" loading="lazy"><figcaption>${esc(g.title)}</figcaption></figure>`).join('');
+  let li = 0;
+  const showLb = i => { li = (i + GALLERY.length) % GALLERY.length; const g = GALLERY[li];
+    $('#lbImg').src = g.img; $('#lbImg').alt = g.title; $('#lbCap').textContent = g.title;
+    $('#lbOrder').href = `https://wa.me/${WA}?text=` + encodeURIComponent(`Salam! Saytda gördüyüm "${g.title}" kimi sifariş vermək istəyirəm.`);
+    $('#lb').classList.add('open'); document.body.classList.add('lock'); };
+  const hideLb = () => { $('#lb').classList.remove('open'); document.body.classList.remove('lock'); };
+  $('#gallery').onclick = e => { const f = e.target.closest('figure'); if (f) showLb(+f.dataset.i); };
+  $('#lbPrev').onclick = () => showLb(li - 1); $('#lbNext').onclick = () => showLb(li + 1);
+  $('#lbClose').onclick = hideLb;
+  $('#lb').onclick = e => { if (e.target.id === 'lb') hideLb(); };
+  addEventListener('keydown', e => {
+    if ($('#lb').classList.contains('open')) { if (e.key === 'Escape') hideLb(); if (e.key === 'ArrowLeft') showLb(li - 1); if (e.key === 'ArrowRight') showLb(li + 1); }
+    else if (e.key === 'Escape') openCart(false);
+  });
+
+  // toast
+  let tt; function toast(m) { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200); }
+
+  // reveal + counters
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  document.querySelectorAll('[data-n]').forEach(el => {
+    const n = +el.dataset.n, plus = el.hasAttribute('data-plus'), t0 = performance.now();
+    const step = t => { const k = Math.min(1, (t - t0) / 1600), v = Math.round(n * (1 - Math.pow(1 - k, 3)));
+      el.textContent = v + (plus && k === 1 ? '+' : ''); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  });
+})();
+</script>
+</body>
+</html>
