@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>addEventListener("error",()=>document.querySelectorAll(".reveal").forEach(e=>e.classList.add("in")));</script>
 <style>
 :root{
   --bg:#0f0d0b;--bg2:#16120e;--card:#1c1712;--line:#352b20;
@@ -434,7 +435,7 @@ footer{padding:56px 0 30px;border-top:1px solid var(--line);background:var(--bg2
 <div class="toast" id="toast"></div>
 <a class="wa-float" href="https://wa.me/994773113855" target="_blank" rel="noopener" aria-label="WhatsApp"><svg><use href="#wa"/></svg></a>
 
-<script src="products.js"></script>
+<script src="products.js?v=3"></script>
 <script>
 (() => {
   const WA = '994773113855';
@@ -567,13 +568,14 @@ footer{padding:56px 0 30px;border-top:1px solid var(--line);background:var(--bg2
   $('#lb').onclick = e => { if (e.target.id === 'lb') hideLb(); };
   // videos
   const playIc = '<span class="play"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l14 8-14 8z"/></svg></span>';
-  $('#vidList').innerHTML = VIDEOS.map((v, i) =>
+  const VIDS = window.VIDEOS || [];
+  $('#vidList').innerHTML = VIDS.map((v, i) =>
     `<button class="vid reveal${i === 0 ? ' big' : ''}" data-i="${i}"><img src="video/${v.f}.jpg" alt="${esc(v.t)}" loading="lazy">${playIc}<b>${esc(v.t)}</b><small>▶ ${esc(v.d)}</small></button>`).join('');
   const vmv = $('#vmVideo');
   const hideVm = () => { vmv.pause(); vmv.removeAttribute('src'); vmv.load(); $('#vm').classList.remove('open'); document.body.classList.remove('lock'); };
   $('#vidList').onclick = e => {
     const c = e.target.closest('.vid'); if (!c) return;
-    const v = VIDEOS[+c.dataset.i];
+    const v = VIDS[+c.dataset.i]; if (!v) return;
     vmv.poster = `video/${v.f}.jpg`; vmv.src = `video/${v.f}.mp4`;
     $('#vmTitle').textContent = v.t; $('#vmText').textContent = v.text;
     $('#vm').classList.add('open'); document.body.classList.add('lock');
