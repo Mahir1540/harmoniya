@@ -72,3 +72,33 @@ window.GALLERY = [
   { img: "img/sweets-platter.jpg", title: "Ziyafət şirniyyatları" },
   { img: "img/box-carved-lokum.jpg", title: "Oyma qutu" }
 ];
+
+// Videolar: fayllar video/ qovluğundadır (ad.mp4 + ad.jpg üz şəkli)
+window.VIDEOS = [
+  { f: "ulduz-qutu", d: "0:27", t: "Ulduz qutunun doldurulması",
+    text: "Püstə, badam, kişmiş, qoz: hər bölmə əl ilə, təzə çərəzlə doldurulur. Bayram süfrəsi və hədiyyə üçün ən sevilən qutumuz." },
+  { f: "buta-qutu", d: "0:20", t: "Buta formalı çərəz qutusu",
+    text: "Milli buta naxışlı taxta qutu, 8 bölmədə müxtəlif çərəz və quru meyvə. Elçilik və Novruz üçün xüsusi seçim." },
+  { f: "sini-duzumu", d: "0:53", t: "Siniyə şirniyyat düzümü",
+    text: "Şəkərbura, qurabiyə və peçenyelər hörmə siniyə bir-bir düzülür. Xonça və mərasimlər üçün sifarişlə hazırlanır." },
+  { f: "qirmizi-tort", d: "0:19", t: "Qırmızı çiçəkli tortun bəzədilməsi",
+    text: "Şəkər xəmirindən iri çiçəklər və qızılı detallar. Tortlarımız istədiyiniz dizaynda hazırlanır." },
+  { f: "cizkeyk", d: "0:13", t: "San Sebastian çizkeyki",
+    text: "Kərə yağı kağızında, yüksək temperaturda bişirilən kremli çizkeyk. Hazırlanmasından vitrinə qədər." },
+  { f: "tortlar", d: "0:23", t: "Gündəlik tort çeşidimiz",
+    text: "Oreo, şokolad, meyvəli və karamelli tortlar, dilim pirojnalar. Hər gün təzə." },
+  { f: "hediyye-qutu", d: "0:29", t: "Enerji içkili çərəz qutusu",
+    text: "Kişilər üçün hədiyyə: taxta qutuda çərəz, quru meyvə və enerji içkiləri. Ad günü və təbrik üçün." },
+  { f: "cay-sufresi", d: "0:17", t: "Çay süfrəsi üçün dəstlər",
+    text: "Şirniyyat qutuları, konfet dəstləri və çərəz qabları. Qonaq süfrəsinə və hədiyyəyə hazır." },
+  { f: "yeni-il", d: "0:22", t: "Yeni il süfrəsi",
+    text: "Kivi, manqo, püstə və kəşyu ilə naxışlı qutu. Bayram masanız üçün zövqlü əlavə." },
+  { f: "qutu-formalari", d: "0:30", t: "Əl işi taxta qutularımız",
+    text: "Ulduz, çiçək, buta və çoxbucaqlı oyma qutular. İstədiyiniz formanı seçin, biz dolduraq." },
+  { f: "magaza-vitrin", d: "0:28", t: "Mağazamızın vitrini",
+    text: "Xurma çeşidləri, qablaşdırılmış şirniyyatlar və hədiyyəlik qutular. Gəlin, özünüz seçin." },
+  { f: "kulic", d: "0:18", t: "Bayram kuliçləri",
+    text: "Rəngarəng qablarda, şəkər şirəsi və rəngli səpintilərlə bəzədilmiş bayram kuliçləri." },
+  { f: "acilis", d: "0:42", t: "Yeni mağazamızın açılışı",
+    text: "Şirniyyat və çərəz aləmi yeni ünvanda: geniş çeşid, oyuncaqlar, ədviyyatlar və daha çoxu." }
+];
