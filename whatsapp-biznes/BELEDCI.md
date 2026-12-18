@@ -33,27 +33,79 @@ Bunlardan birini seçin:
 ---
 
 ## 2. Avtomatik mesajlar
-(WhatsApp Business → Alətlər / Business tools)
+(WhatsApp Business → Ayarlar → Biznes alətləri)
 
-**Salamlama mesajı (Greeting):**
-> Salam! KodUsta-ya xoş gəlmisiniz 👋
-> Sizə necə kömək edə bilərik?
+**Salamlama mesajı (Greeting message):**
+> Salam! 👋 KodUsta-ya xoş gəlmisiniz.
+>
+> Nə ilə kömək edə bilərik?
 > 1️⃣ Sayt hazırlanması
 > 2️⃣ Kompüter xidməti
-> Rəqəmi yazın, qısa zamanda cavab verəcəyik.
+> 3️⃣ Qiymətlər
+>
+> Rəqəmi yazın, qısa zamanda cavab verəcəyik 🙂
 
-**İş vaxtından kənar (Away):**
-> Salam! Hazırda iş vaxtından kənardayıq 🌙
+**İş vaxtından kənar (Away message):**
+> Salam! 🌙 Hazırda iş vaxtından kənardayıq.
 > Mesajınızı yazın, səhər ilk iş olaraq cavab verəcəyik.
+> 🕙 İş saatları: B.e – Şənbə, 10:00 – 20:00
 
 ### Sürətli cavablar (Quick replies)
-| Qısayol | Mətn |
-|---|---|
-| `/sayt` | Sayt üçün bunları bilmək istərdik: 1) Biznesinizin sahəsi 2) Neçə səhifə lazımdır 3) Məhsul/xidmət siyahısı varmı 4) Nümunə bəyəndiyiniz sayt. Bundan sonra qiymət və müddəti deyəcəyik. |
-| `/isler` | Gördüyümüz işlərə baxa bilərsiniz: 🍬 Harmoniya — https://mahir1540.github.io/harmoniya/ 🦷 DentaLove — https://mahir1540.github.io/dentalove/ |
-| `/pc` | Kompüterinizdə hansı problem var? Modelini və problemi qısa yazın, mümkünsə şəkil/video göndərin. |
-| `/unvan` | Evə və ofisə çağırışla gəlirik. Ünvanınızı və uyğun vaxtı yazın. |
-| `/tesekkur` | Bizi seçdiyiniz üçün təşəkkür edirik! 🙏 Razı qaldınızsa, kiçik rəy yazsanız çox sevinərik. |
+Söhbətdə `/` yazıb qısayolu seçəndə mətn hazır gəlir.
+
+**`/sayt`**
+> Çox gözəl! 🌐 Sizə uyğun saytı təklif etmək üçün bir neçə sual:
+> 1) Biznesiniz nə ilə məşğuldur?
+> 2) Saytda nələr olmalıdır? (məhsullar, xidmətlər, qiymətlər, əlaqə)
+> 3) Bəyəndiyiniz nümunə sayt varmı?
+> 4) Loqo və şəkilləriniz hazırdır?
+> Cavablardan sonra dəqiq qiymət və müddəti deyəcəyik.
+
+**`/qiymet`**
+> 💰 Sayt qiymətlərimiz:
+> 🟢 Start — 300 AZN-dən (vizit-kart sayt, əlaqə, xəritə, WhatsApp düyməsi)
+> 🟡 Biznes — 600 AZN-dən (məhsul kataloqu, WhatsApp sifariş səbəti, qalereya, Google-da görünmə)
+> 🔴 Premium — 900 AZN-dən (çoxdilli sayt, idarəetmə paneli)
+> ✅ Hər paketdə telefona uyğun dizayn və 2 pulsuz düzəliş
+> 🎁 İlk 5 müştəriyə 20% endirim!
+
+**`/isler`**
+> Hazırladığımız saytlara baxa bilərsiniz 👇
+> 🍬 Harmoniya: https://mahir1540.github.io/harmoniya/
+> 🦷 DentaLove: https://mahir1540.github.io/dentalove/
+> 👩‍⚕️ Dr. Günel Rəhimli: https://mahir1540.github.io/dr-gunel-rehimli/
+> Telefondan da açıb yoxlayın, hamısı mobil uyğundur 📱
+
+**`/odenis`**
+> Ödəniş qaydası:
+> 1️⃣ İşə başlayanda 50% əvvəlcədən
+> 2️⃣ Sayt hazır olub sizə göstəriləndə qalan 50%
+> Domen (sayt adı, məsələn ad.az) ayrıca ödənilir, təxminən 25–40 AZN/il.
+
+**`/pc`**
+> Kompüterinizdə hansı problem var? 💻
+> Modelini və problemi qısa yazın, mümkünsə şəkil və ya video göndərin.
+> Windows yazılması 25 AZN · təmizlik və sürətləndirmə 20 AZN-dən · virus təmizlənməsi 20 AZN
+
+**`/unvan`**
+> Evə və ofisə çağırışla gəlirik 🚗
+> Ünvanınızı və sizə uyğun vaxtı yazın.
+
+**`/tesekkur`**
+> Bizi seçdiyiniz üçün təşəkkür edirik! 🙏
+> Razı qaldınızsa, qısa rəy yazsanız çox sevinərik. Dostlarınıza da tövsiyə edə bilərsiniz 😊
+
+### Tanışlara ilk mesaj (yayım / broadcast)
+WhatsApp Business → Yayım siyahısı (Broadcast). Mesaj yalnız sizin nömrənizi telefonunda yadda saxlayanlara çatır.
+> Salam! 👋 Sizə yeni işim haqqında xəbər vermək istədim.
+> **KodUsta** adı ilə sayt hazırlanması və kompüter xidmətləri göstərirəm:
+> 🌐 Biznes saytları — 300 AZN-dən
+> 🔧 Windows yazılması, təmizlik, virus, proqram quraşdırma
+>
+> Hazırladığım saytlara buradan baxa bilərsiniz:
+> https://mahir1540.github.io/harmoniya/
+>
+> Sizə və ya tanışlarınıza lazım olsa, yazın. Paylaşsanız çox sevinərəm 🙏
 
 ### Etiketlər (Labels)
 `Yeni müştəri` · `Sayt` · `Kompüter` · `Ödəniş gözlənilir` · `Tamamlandı`
