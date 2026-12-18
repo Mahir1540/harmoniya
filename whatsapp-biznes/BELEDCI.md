@@ -177,3 +177,14 @@ Storis üçün isə `status-*.png` fayllarından istifadə edin.
 > 📩 Dəqiq qiymət üçün WhatsApp-a yazın
 >
 > #saytqiyməti #saytyaratmaq #vebsayt #biznes #bakı #azərbaycan #kodusta
+
+---
+
+## 8. "Əl işimiz" storisləri (3 demo sayt)
+Ardıcıl paylaşın:
+1. `status-7-el-isi-harmoniya.png`: Harmoniya, https://mahir1540.github.io/harmoniya/
+2. `status-8-el-isi-dentalove.png`: DentaLove, https://mahir1540.github.io/dentalove/
+3. `status-9-el-isi-dr-gunel.png`: Dr. Günel Rəhimli, https://mahir1540.github.io/dr-gunel-rehimli/
+
+Instagram storisində hər şəklə **"Link" stikeri** əlavə edib həmin saytın linkini qoyun, izləyici saytı özü açıb baxsın.
+Hamısını **"Əl işlərimiz"** adlı Highlight-a (seçilmiş storis) yığın.
