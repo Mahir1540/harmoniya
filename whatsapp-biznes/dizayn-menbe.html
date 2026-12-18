@@ -68,6 +68,19 @@ ul.list li i.a{background:var(--amber)}
 .steps div:not(:last-child)::after{content:"";position:absolute;top:44px;left:calc(50% + 54px);right:calc(-50% + 54px);border-top:4px dashed rgba(255,181,46,.5)}
 #p5{--ll:50px;--lw:640px;--bz:10px;--pr:40px;--pw:170px;--fg:12px;--fp:10px 16px;--fs:25px;--fi:44px}#p5 .gap{height:30px}
 #s5{--ll:40px;--lw:700px;--bz:11px;--pr:30px;--pw:200px;--fg:12px;--fp:12px 18px;--fs:28px;--fi:48px}#s5 .gap{height:34px}#s5 .steps{margin-bottom:30px}#s5 .steps div{font-size:26px}#s5 .steps div span{width:70px;height:70px;font-size:36px;margin-bottom:10px}#s5 .steps div:not(:last-child)::after{top:35px;left:calc(50% + 44px);right:calc(-50% + 44px)}
+.pk{position:relative;display:flex;flex-direction:column;gap:var(--pg)}
+.pk>div{background:rgba(255,255,255,.05);border:2px solid rgba(255,255,255,.1);border-radius:26px;padding:var(--pp);position:relative}
+.pk>div.hot{background:linear-gradient(135deg,rgba(31,214,196,.18),rgba(31,214,196,.04));border:3px solid var(--teal)}
+.pk .top{display:flex;justify-content:space-between;align-items:baseline}
+.pk .nm{font-size:var(--pn);font-weight:800}
+.pk .pr{font-size:var(--pv);font-weight:800;color:var(--amber);white-space:nowrap}
+.pk .pr small{font-size:.5em;color:#C3D3EE;font-weight:600}
+.pk .ds{font-size:var(--pd);color:#C3D3EE;margin-top:8px;line-height:1.35}
+.pk .badge{position:absolute;top:-20px;right:28px;background:var(--teal);color:var(--navy);font-size:calc(var(--pd)*.85);font-weight:800;padding:6px 18px;border-radius:999px}
+.gift{position:relative;text-align:center;font-size:var(--gf);font-weight:700;color:var(--amber);background:rgba(255,181,46,.1);border:2px dashed rgba(255,181,46,.5);border-radius:22px;padding:16px}
+.note{position:relative;text-align:center;font-size:var(--nf);color:#A9BEDF}
+#p6{--pg:22px;--pp:22px 30px;--pn:40px;--pv:48px;--pd:26px;--gf:32px;--nf:24px}#p6 .gap{height:30px}
+#s6{--pg:30px;--pp:28px 36px;--pn:52px;--pv:64px;--pd:34px;--gf:40px;--nf:30px}#s6 .gap{height:44px}#s6 .note{margin-bottom:36px}#s6 .ds{font-size:31px}
 </style></head><body>
 <template id="mark"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5BF2E3"/><stop offset="1" stop-color="#14B3E6"/></linearGradient></defs>
@@ -200,6 +213,32 @@ ul.list li i.a{background:var(--amber)}
  <div class="feat"><div><b>📱</b>Telefona uyğun dizayn</div><div><b>💬</b>WhatsApp sifariş düyməsi</div><div><b>🛍️</b>Məhsul və qiymətlər</div><div><b>🔍</b>Google-da görünmə</div><div><b>⚡</b>Sürətli yüklənmə</div><div><b>🌍</b>Domen və hostinq köməyi</div></div>
  <div class="gap"></div><div class="steps"><div><span>1</span>Yazırsınız</div><div><span>2</span>Dizayn</div><div><span>3</span>Hazırlıq</div><div><span>4</span>Sayt açılır</div></div>
  <div class="cta">Saytınızı sifariş edin 🚀<small>Pulsuz məsləhət · WhatsApp-a yazın</small></div>
+</div>
+<div id="p6" class="art bg grid st post">
+ <div class="brand"><i class="m"></i><div class="word">Kod<b>Usta</b></div></div><div class="gap2"></div>
+ <span class="tag">💰 Sayt qiymətləri</span><div class="gap2"></div>
+ <h1 style="font-size:76px">Sayt <em>300 AZN-dən</em></h1><div class="gap"></div>
+ <div class="pk">
+  <div><div class="top"><span class="nm">🟢 Start</span><span class="pr">300 <small>AZN-dən</small></span></div><div class="ds">Vizit-kart sayt · xidmətlər, əlaqə, xəritə · WhatsApp düyməsi</div></div>
+  <div class="hot"><span class="badge">⭐ Ən çox seçilən</span><div class="top"><span class="nm">🟡 Biznes</span><span class="pr">500 <small>AZN-dən</small></span></div><div class="ds">Məhsul kataloqu · WhatsApp sifariş səbəti · qalereya · Google-da görünmə</div></div>
+  <div><div class="top"><span class="nm">🔴 Premium</span><span class="pr">900 <small>AZN-dən</small></span></div><div class="ds">Çoxdilli sayt · idarəetmə paneli · onlayn ödəniş</div></div>
+ </div><div class="gap"></div>
+ <div class="gift">🎁 İlk 5 müştəriyə 20% endirim</div><div class="gap2"></div>
+ <div class="note">Hər paketdə: telefona uyğun dizayn · 2 pulsuz düzəliş</div>
+ <div class="cta">Dəqiq qiymət üçün yazın 📩<small>Pulsuz məsləhət · WhatsApp</small></div>
+</div>
+<div id="s6" class="art bg grid st">
+ <div class="brand"><i class="m"></i><div class="word">Kod<b>Usta</b></div></div><div class="gap2"></div>
+ <span class="tag">💰 Sayt qiymətləri</span><div class="gap2"></div>
+ <h1 style="font-size:110px">Sayt<br><em style="white-space:nowrap">300 AZN-dən</em></h1><div class="gap"></div>
+ <div class="pk">
+  <div><div class="top"><span class="nm">🟢 Start</span><span class="pr">300 <small>AZN-dən</small></span></div><div class="ds">Vizit-kart sayt · xidmətlər, əlaqə, xəritə · WhatsApp düyməsi</div></div>
+  <div class="hot"><span class="badge">⭐ Ən çox seçilən</span><div class="top"><span class="nm">🟡 Biznes</span><span class="pr">500 <small>AZN-dən</small></span></div><div class="ds">Məhsul kataloqu · WhatsApp sifariş səbəti · qalereya · Google-da görünmə</div></div>
+  <div><div class="top"><span class="nm">🔴 Premium</span><span class="pr">900 <small>AZN-dən</small></span></div><div class="ds">Çoxdilli sayt · idarəetmə paneli · onlayn ödəniş</div></div>
+ </div><div class="gap"></div>
+ <div class="gift">🎁 İlk 5 müştəriyə 20% endirim</div><div class="gap2"></div>
+ <div class="note">Hər paketdə: telefona uyğun dizayn · 2 pulsuz düzəliş</div>
+ <div class="cta">Dəqiq qiymət üçün yazın 📩<small>Pulsuz məsləhət · WhatsApp</small></div>
 </div>
 <script>document.querySelectorAll('i.m').forEach(e=>{e.outerHTML=document.getElementById('mark').innerHTML});</script>
 </body></html>

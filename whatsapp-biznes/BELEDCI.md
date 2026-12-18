@@ -65,9 +65,9 @@ Qiymətlər təklifdir — öz bazarınıza görə dəyişin.
 
 | Xidmət | Qiymət (təklif) | Şəkil |
 |---|---|---|
-| Vizit-kart sayt (1 səhifə) | 150 AZN-dən | `status-2-islerimiz.png` |
-| Biznes saytı (məhsullar + WhatsApp sifariş) | 300 AZN-dən | `harmoniya.png` |
-| Klinika / xidmət saytı | 300 AZN-dən | `dentalove.png` |
+| Start — vizit-kart sayt | 300 AZN-dən | `status-2-islerimiz.png` |
+| Biznes — məhsul kataloqu + WhatsApp sifariş | 500 AZN-dən | `harmoniya.png` |
+| Premium — çoxdilli, idarəetmə paneli, onlayn ödəniş | 900 AZN-dən | `dentalove.png` |
 | Windows yazılması + drayverlər | 25 AZN | `status-3-komputer.png` |
 | Təmizlik və sürətləndirmə | 20 AZN-dən | `status-3-komputer.png` |
 | Virus təmizlənməsi | 20 AZN | `status-3-komputer.png` |
@@ -151,3 +151,29 @@ Storis üçün isə `status-*.png` fayllarından istifadə edin.
 > 📩 Pulsuz məsləhət üçün WhatsApp-a yazın!
 >
 > #sayt #saytyaratmaq #veb #vebsayt #biznes #bakı #azərbaycan #onlaynsatış #kodusta
+
+---
+
+## 7. Qiymətlər postu
+- `post-6-qiymetler.jpg` (1080×1350): lent postu
+- `status-6-qiymetler.png` (1080×1920): status və storis
+
+**Şərtlər:** 50% əvvəlcədən, 50% sayt hazır olanda · 2 pulsuz düzəliş · domen ayrıca ödənilir · aylıq dəstək 20–30 AZN
+
+**Post altına yazı:**
+> 💰 Sayt qiymətləri 300 AZN-dən başlayır!
+>
+> 🟢 Start — 300 AZN-dən
+> Vizit-kart sayt: xidmətlər, əlaqə, xəritə, WhatsApp düyməsi
+>
+> 🟡 Biznes — 500 AZN-dən ⭐
+> Məhsul kataloqu, WhatsApp sifariş səbəti, qalereya, Google-da görünmə
+>
+> 🔴 Premium — 900 AZN-dən
+> Çoxdilli sayt, idarəetmə paneli, onlayn ödəniş
+>
+> ✅ Hər paketdə telefona uyğun dizayn və 2 pulsuz düzəliş
+> 🎁 İlk 5 müştəriyə 20% endirim!
+> 📩 Dəqiq qiymət üçün WhatsApp-a yazın
+>
+> #saytqiyməti #saytyaratmaq #vebsayt #biznes #bakı #azərbaycan #kodusta
