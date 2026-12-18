@@ -1,0 +1,104 @@
+# KodUsta — WhatsApp Business bələdçisi
+
+**Ad:** KodUsta
+**Məna:** "Kod" (sayt, proqram) + "Usta" (kompüter ustası). Ad hər iki xidməti əhatə edir.
+**Rənglər:** tünd göy `#0A1630`, firuzəyi `#1FD6C4`, narıncı `#FFB52E`
+
+---
+
+## 1. Profil
+
+| Sahə | Nə yazmalı |
+|---|---|
+| **Profil şəkli** | `1-profil-sekli.png` |
+| **Biznes adı** | KodUsta |
+| **Kateqoriya** | IT Services (əlavə olaraq: Computer Repair) |
+| **Ünvan** | Bakı (dəqiq ünvanı yazmayın, sadəcə şəhər kifayətdir) |
+| **İş saatları** | B.e – Şənbə, 10:00 – 20:00 |
+| **Vebsayt** | https://mahir1540.github.io/harmoniya/ (öz saytınız olana qədər nümunə kimi) |
+
+### Təsvir (Description)
+> 💻 Sayt hazırlanması və kompüter xidmətləri
+> 🌐 Biznes saytları, onlayn sifariş sistemi, WhatsApp düyməsi
+> 🔧 Windows yazılması, təmizlik, virus, proqram quraşdırma
+> ⭐ İşlərimiz: Harmoniya (şirniyyat mağazası), DentaLove (stomatologiya)
+> 📩 Pulsuz məsləhət üçün yazın!
+
+### "Haqqında" (About) — qısa status sətri
+Bunlardan birini seçin:
+- `💻 Sayt və kompüter xidmətləri | Yazın, həll edək`
+- `🌐 Saytınızı hazırlayırıq · 🔧 Kompüterinizi düzəldirik`
+- `Biznesinizi rəqəmsal dünyaya çıxarırıq 🚀`
+
+---
+
+## 2. Avtomatik mesajlar
+(WhatsApp Business → Alətlər / Business tools)
+
+**Salamlama mesajı (Greeting):**
+> Salam! KodUsta-ya xoş gəlmisiniz 👋
+> Sizə necə kömək edə bilərik?
+> 1️⃣ Sayt hazırlanması
+> 2️⃣ Kompüter xidməti
+> Rəqəmi yazın, qısa zamanda cavab verəcəyik.
+
+**İş vaxtından kənar (Away):**
+> Salam! Hazırda iş vaxtından kənardayıq 🌙
+> Mesajınızı yazın, səhər ilk iş olaraq cavab verəcəyik.
+
+### Sürətli cavablar (Quick replies)
+| Qısayol | Mətn |
+|---|---|
+| `/sayt` | Sayt üçün bunları bilmək istərdik: 1) Biznesinizin sahəsi 2) Neçə səhifə lazımdır 3) Məhsul/xidmət siyahısı varmı 4) Nümunə bəyəndiyiniz sayt. Bundan sonra qiymət və müddəti deyəcəyik. |
+| `/isler` | Gördüyümüz işlərə baxa bilərsiniz: 🍬 Harmoniya — https://mahir1540.github.io/harmoniya/ 🦷 DentaLove — https://mahir1540.github.io/dentalove/ |
+| `/pc` | Kompüterinizdə hansı problem var? Modelini və problemi qısa yazın, mümkünsə şəkil/video göndərin. |
+| `/unvan` | Evə və ofisə çağırışla gəlirik. Ünvanınızı və uyğun vaxtı yazın. |
+| `/tesekkur` | Bizi seçdiyiniz üçün təşəkkür edirik! 🙏 Razı qaldınızsa, kiçik rəy yazsanız çox sevinərik. |
+
+### Etiketlər (Labels)
+`Yeni müştəri` · `Sayt` · `Kompüter` · `Ödəniş gözlənilir` · `Tamamlandı`
+
+---
+
+## 3. Kataloq (Catalog)
+Qiymətlər təklifdir — öz bazarınıza görə dəyişin.
+
+| Xidmət | Qiymət (təklif) | Şəkil |
+|---|---|---|
+| Vizit-kart sayt (1 səhifə) | 150 AZN-dən | `status-2-islerimiz.png` |
+| Biznes saytı (məhsullar + WhatsApp sifariş) | 300 AZN-dən | `harmoniya.png` |
+| Klinika / xidmət saytı | 300 AZN-dən | `dentalove.png` |
+| Windows yazılması + drayverlər | 25 AZN | `status-3-komputer.png` |
+| Təmizlik və sürətləndirmə | 20 AZN-dən | `status-3-komputer.png` |
+| Virus təmizlənməsi | 20 AZN | `status-3-komputer.png` |
+| Proqram quraşdırma | 10 AZN-dən | `status-3-komputer.png` |
+
+---
+
+## 4. Status planı
+Hazır şəkillər (1080×1920, status ölçüsü):
+
+| Gün | Şəkil | Altına yazı |
+|---|---|---|
+| 1-ci gün | `status-1-salam.png` | Artıq WhatsApp-dayıq! Sual üçün yazın 👇 |
+| 2-ci gün | `status-2-islerimiz.png` | Son işlərimiz 🔥 Sizin biznes üçün də edə bilərik |
+| 3-cü gün | `status-3-komputer.png` | Kompüter problemi? Yazın, həll edək 🔧 |
+| 4-cü gün | `status-4-niye-sayt.png` | Saytı olmayan biznes müştəri itirir 📉 |
+
+Sonra həftədə 3–4 dəfə paylaşın. Fikirlər:
+- 📱 Saytın telefonda ekran videosu (Harmoniya-da aşağı sürüşdürmək)
+- 🔧 Kompüter təmirindən **əvvəl / sonra** şəkli
+- 💬 Müştəri rəyinin ekran şəkli (icazə alaraq)
+- 💡 Faydalı məsləhət: "Kompüteri sürətləndirmək üçün 3 addım"
+- 🎁 Endirim: "Bu həftə Windows yazılması 20 AZN"
+- ❓ Sorğu: "Saytınız var? Bəli / Xeyr"
+
+**Qayda:** hər statusun sonunda müraciət çağırışı olsun ("Yazın", "Qiymət soruşun").
+
+---
+
+## Fayllar
+- `1-profil-sekli.png` — profil şəkli (640×640, dairəyə uyğundur)
+- `2-loqo-genis.png` — geniş loqo (paylaşmaq, kartvizit, Instagram üçün)
+- `status-*.png` — hazır statuslar
+- `dizayn-menbe.html` + `render.js` — mənbə; mətni dəyişib `node render.js` ilə yenidən çıxarmaq olar
