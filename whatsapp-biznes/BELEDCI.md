@@ -66,8 +66,8 @@ Qiymətlər təklifdir — öz bazarınıza görə dəyişin.
 | Xidmət | Qiymət (təklif) | Şəkil |
 |---|---|---|
 | Start — vizit-kart sayt | 300 AZN-dən | `status-2-islerimiz.png` |
-| Biznes — məhsul kataloqu + WhatsApp sifariş | 500 AZN-dən | `harmoniya.png` |
-| Premium — çoxdilli, idarəetmə paneli, onlayn ödəniş | 900 AZN-dən | `dentalove.png` |
+| Biznes — məhsul kataloqu + WhatsApp sifariş | 600 AZN-dən | `harmoniya.png` |
+| Premium — çoxdilli sayt, idarəetmə paneli | 900 AZN-dən | `dentalove.png` |
 | Windows yazılması + drayverlər | 25 AZN | `status-3-komputer.png` |
 | Təmizlik və sürətləndirmə | 20 AZN-dən | `status-3-komputer.png` |
 | Virus təmizlənməsi | 20 AZN | `status-3-komputer.png` |
@@ -166,11 +166,11 @@ Storis üçün isə `status-*.png` fayllarından istifadə edin.
 > 🟢 Start — 300 AZN-dən
 > Vizit-kart sayt: xidmətlər, əlaqə, xəritə, WhatsApp düyməsi
 >
-> 🟡 Biznes — 500 AZN-dən ⭐
+> 🟡 Biznes — 600 AZN-dən ⭐
 > Məhsul kataloqu, WhatsApp sifariş səbəti, qalereya, Google-da görünmə
 >
 > 🔴 Premium — 900 AZN-dən
-> Çoxdilli sayt, idarəetmə paneli, onlayn ödəniş
+> Çoxdilli sayt, idarəetmə paneli
 >
 > ✅ Hər paketdə telefona uyğun dizayn və 2 pulsuz düzəliş
 > 🎁 İlk 5 müştəriyə 20% endirim!
