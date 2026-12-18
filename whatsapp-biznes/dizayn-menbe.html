@@ -52,6 +52,22 @@ ul.list li i.a{background:var(--amber)}
 #sq{width:1080px;height:1080px;display:flex;flex-direction:column;align-items:center;justify-content:center}
 #sq svg{width:460px}#sq .word{font-size:120px;margin-top:20px}#sq .sub{font-size:32px;font-weight:500;color:#A9BEDF;letter-spacing:.14em;margin-top:16px}
 #p3 h1{font-size:76px!important}#p3 ul.compact li{padding:10px 26px}.post ul.compact{margin-bottom:30px}
+.mock{position:relative;width:100%}
+.laptop{position:relative;margin-left:var(--ll);width:var(--lw)}
+.laptop .scr{border:var(--bz) solid #1d2a44;border-bottom-width:calc(var(--bz)*1.6);border-radius:22px 22px 0 0;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.laptop .scr img{width:100%;display:block}
+.laptop .base{height:calc(var(--bz)*2.2);background:linear-gradient(#2a3a5c,#141f36);border-radius:0 0 26px 26px;margin:0 -6%}
+.mphone{position:absolute;right:var(--pr);bottom:0;width:var(--pw);border:9px solid #1d2a44;border-radius:34px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.6)}
+.mphone img{width:100%;display:block}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:var(--fg);position:relative}
+.feat div{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.05);border:2px solid rgba(255,255,255,.09);border-radius:20px;padding:var(--fp);font-size:var(--fs);font-weight:600;line-height:1.2}
+.feat b{flex:none;width:var(--fi);height:var(--fi);border-radius:14px;background:var(--teal);display:grid;place-items:center;font-size:calc(var(--fi)*.5)}
+.steps{display:flex;justify-content:space-between;position:relative}
+.steps div{flex:1;text-align:center;font-size:30px;font-weight:600;color:#C3D3EE;position:relative}
+.steps div span{display:grid;place-items:center;width:88px;height:88px;margin:0 auto 16px;border-radius:50%;background:var(--amber);color:var(--navy);font-size:44px;font-weight:800}
+.steps div:not(:last-child)::after{content:"";position:absolute;top:44px;left:calc(50% + 54px);right:calc(-50% + 54px);border-top:4px dashed rgba(255,181,46,.5)}
+#p5{--ll:50px;--lw:640px;--bz:10px;--pr:40px;--pw:170px;--fg:12px;--fp:10px 16px;--fs:25px;--fi:44px}#p5 .gap{height:30px}
+#s5{--ll:40px;--lw:700px;--bz:11px;--pr:30px;--pw:200px;--fg:12px;--fp:12px 18px;--fs:28px;--fi:48px}#s5 .gap{height:34px}#s5 .steps{margin-bottom:30px}#s5 .steps div{font-size:26px}#s5 .steps div span{width:70px;height:70px;font-size:36px;margin-bottom:10px}#s5 .steps div:not(:last-child)::after{top:35px;left:calc(50% + 44px);right:calc(-50% + 44px)}
 </style></head><body>
 <template id="mark"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5BF2E3"/><stop offset="1" stop-color="#14B3E6"/></linearGradient></defs>
@@ -167,5 +183,23 @@ ul.list li i.a{background:var(--amber)}
  <div class="cta">Sayt üçün yazın 📩<small>Qiymət və müddət haqda məlumat verək</small></div>
 </div>
 <div id="sq" class="art bg grid"><i class="m"></i><div class="word">Kod<b>Usta</b></div><div class="sub">SAYT · KOMPÜTER · IT XİDMƏTLƏRİ</div></div>
+<div id="p5" class="art bg grid st post">
+ <div class="brand"><i class="m"></i><div class="word">Kod<b>Usta</b></div></div><div class="gap2"></div>
+ <span class="tag">🌐 Sayt hazırlanması</span><div class="gap2"></div>
+ <h1 style="font-size:70px">Biznesiniz üçün <em>müasir sayt</em></h1><div class="gap"></div>
+ <div class="mock"><div class="laptop"><div class="scr"><img src="harmoniya-desktop.png"></div><div class="base"></div></div><div class="mphone"><img src="dentalove.png"></div></div><div class="gap"></div>
+ <div class="feat"><div><b>📱</b>Telefona uyğun dizayn</div><div><b>💬</b>WhatsApp sifariş düyməsi</div><div><b>🛍️</b>Məhsul və qiymətlər</div><div><b>🔍</b>Google-da görünmə</div><div><b>⚡</b>Sürətli yüklənmə</div><div><b>🌍</b>Domen və hostinq köməyi</div></div>
+ 
+ <div class="cta">Saytınızı sifariş edin 🚀<small>Pulsuz məsləhət · WhatsApp-a yazın</small></div>
+</div>
+<div id="s5" class="art bg grid st">
+ <div class="brand"><i class="m"></i><div class="word">Kod<b>Usta</b></div></div><div class="gap2"></div>
+ <span class="tag">🌐 Sayt hazırlanması</span><div class="gap2"></div>
+ <h1 style="font-size:86px">Biznesiniz üçün <em>müasir sayt</em></h1><div class="gap"></div>
+ <div class="mock"><div class="laptop"><div class="scr"><img src="harmoniya-desktop.png"></div><div class="base"></div></div><div class="mphone"><img src="dentalove.png"></div></div><div class="gap"></div>
+ <div class="feat"><div><b>📱</b>Telefona uyğun dizayn</div><div><b>💬</b>WhatsApp sifariş düyməsi</div><div><b>🛍️</b>Məhsul və qiymətlər</div><div><b>🔍</b>Google-da görünmə</div><div><b>⚡</b>Sürətli yüklənmə</div><div><b>🌍</b>Domen və hostinq köməyi</div></div>
+ <div class="gap"></div><div class="steps"><div><span>1</span>Yazırsınız</div><div><span>2</span>Dizayn</div><div><span>3</span>Hazırlıq</div><div><span>4</span>Sayt açılır</div></div>
+ <div class="cta">Saytınızı sifariş edin 🚀<small>Pulsuz məsləhət · WhatsApp-a yazın</small></div>
+</div>
 <script>document.querySelectorAll('i.m').forEach(e=>{e.outerHTML=document.getElementById('mark').innerHTML});</script>
 </body></html>

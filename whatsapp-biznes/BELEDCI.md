@@ -123,3 +123,31 @@ Storis üçün isə `status-*.png` fayllarından istifadə edin.
 - `status-*.png` — hazır statuslar (WhatsApp status, Instagram/Facebook storis)
 - `post-*.jpg` — Instagram və Facebook lent postları
 - `dizayn-menbe.html` + `render.js` — mənbə; mətni dəyişib `node render.js` ilə yenidən çıxarmaq olar
+
+---
+
+## 6. Sayt hazırlanması postu
+- `post-5-sayt-hazirlanmasi.jpg` (1080×1350): Instagram və Facebook lenti üçün
+- `status-5-sayt-hazirlanmasi.png` (1080×1920): WhatsApp status və storis üçün, iş mərhələləri ilə
+
+**Post altına yazı:**
+> 🌐 Biznesiniz üçün müasir sayt hazırlayırıq!
+>
+> Saytınızda nələr olacaq:
+> 📱 Telefona tam uyğun dizayn
+> 💬 WhatsApp-dan birbaşa sifariş düyməsi
+> 🛍️ Məhsul və qiymətlər bölməsi
+> 🔍 Google-da görünmə
+> ⚡ Sürətli yüklənmə
+> 🌍 Domen və hostinq üçün kömək
+>
+> Necə işləyirik:
+> 1️⃣ Bizə yazırsınız
+> 2️⃣ Dizaynı birlikdə seçirik
+> 3️⃣ Saytı hazırlayırıq
+> 4️⃣ Saytınız açılır 🚀
+>
+> Şəkildəki saytlar bizim real işlərimizdir: Harmoniya və DentaLove.
+> 📩 Pulsuz məsləhət üçün WhatsApp-a yazın!
+>
+> #sayt #saytyaratmaq #veb #vebsayt #biznes #bakı #azərbaycan #onlaynsatış #kodusta
