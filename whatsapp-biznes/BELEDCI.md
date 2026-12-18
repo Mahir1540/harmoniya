@@ -97,8 +97,29 @@ Sonra həftədə 3–4 dəfə paylaşın. Fikirlər:
 
 ---
 
+## 5. Instagram və Facebook postları
+Status şəkilləri (9:16) postda kəsilir və ya yüklənmir. Post üçün bu fayllardan istifadə edin:
+
+| Fayl | Ölçü | Harada |
+|---|---|---|
+| `post-0-loqo.jpg` | 1080×1080 | İlk post, Instagram/Facebook profil şəkli |
+| `post-1-salam.jpg` … `post-4-niye-sayt.jpg` | 1080×1350 (4:5) | Lent postu |
+
+Instagram-da yükləyəndə aşağı küncdəki **⤢ (ölçü) düyməsinə** basın ki, şəkil tam (4:5) görünsün.
+Storis üçün isə `status-*.png` fayllarından istifadə edin.
+
+**Post altına yazı nümunəsi:**
+> 💻 KodUsta — sayt hazırlanması və kompüter xidmətləri
+> 🌐 Biznesiniz üçün müasir, telefona uyğun sayt
+> 🔧 Windows, təmizlik, virus, proqram quraşdırma
+> 📩 Pulsuz məsləhət üçün WhatsApp-a yazın
+> #sayt #saytyaratmaq #kompütertəmiri #windows #bakı #azərbaycan #biznes
+
+---
+
 ## Fayllar
 - `1-profil-sekli.png` — profil şəkli (640×640, dairəyə uyğundur)
 - `2-loqo-genis.png` — geniş loqo (paylaşmaq, kartvizit, Instagram üçün)
-- `status-*.png` — hazır statuslar
+- `status-*.png` — hazır statuslar (WhatsApp status, Instagram/Facebook storis)
+- `post-*.jpg` — Instagram və Facebook lent postları
 - `dizayn-menbe.html` + `render.js` — mənbə; mətni dəyişib `node render.js` ilə yenidən çıxarmaq olar
