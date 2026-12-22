@@ -100,6 +100,24 @@ ul.list li i.a{background:var(--amber)}
 #ad1 .prices strong{display:block;font-size:52px;font-weight:800;color:var(--amber);margin-top:4px}
 #ad1 .prices small{font-size:22px;color:#A9BEDF;font-weight:600}
 #ad1 .cta{font-size:40px;padding:26px;border-radius:26px}#ad1 .cta small{font-size:26px}
+#hk{width:1080px;height:1350px;padding:64px 72px 72px;display:flex;flex-direction:column}
+#hk>*{flex:none}
+#hk .brand svg{width:80px}#hk .brand .word{font-size:42px}
+#hk h1{font-size:88px;line-height:1}
+#hk .sub{font-size:32px;line-height:1.35;color:#C3D3EE;position:relative}
+#hk .sub b{color:#fff}
+#hk .stage{position:relative;height:500px}
+#hk .ph{position:absolute;left:10px;top:0;width:270px;border:10px solid #1d2a44;border-radius:40px;overflow:hidden;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.6);height:500px}
+#hk .ph img{width:100%;display:block}
+#hk .nt{position:absolute;left:230px;width:660px;display:flex;align-items:center;gap:22px;background:rgba(244,248,255,.97);color:#0A1630;border-radius:28px;padding:22px 26px;box-shadow:0 24px 50px rgba(0,0,0,.45)}
+#hk .nt i{font-style:normal;flex:none;width:72px;height:72px;border-radius:18px;display:grid;place-items:center;font-size:40px}
+#hk .nt .t{font-size:24px;font-weight:600;color:#5B6B86}
+#hk .nt .m{font-size:29px;font-weight:700;margin-top:2px;line-height:1.2}
+#hk .nt em{white-space:nowrap;font-style:normal;margin-left:auto;align-self:flex-start;font-size:22px;color:#8A97AD;font-weight:600}
+#hk .n1{top:20px}#hk .n2{top:180px;left:266px}#hk .n3{top:340px}
+#hk .price{position:relative;text-align:center;font-size:32px;font-weight:700;color:#C3D3EE}
+#hk .price b{color:var(--amber);font-weight:800}
+#hk .cta{margin-top:auto;font-size:46px;padding:30px;border-radius:30px}#hk .cta small{font-size:28px}
 </style></head><body>
 <template id="mark"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5BF2E3"/><stop offset="1" stop-color="#14B3E6"/></linearGradient></defs>
@@ -297,6 +315,19 @@ ul.list li i.a{background:var(--amber)}
  <div style="height:26px"></div>
  <div class="gift" style="--gf:30px">🎁 İlk 5 müştəriyə 20% endirim</div>
  <div class="cta">WhatsApp-a yazın 💬<small>1 il domen və hostinq daxil · Pulsuz məsləhət</small></div>
+</div>
+<div id="hk" class="art bg grid">
+ <div class="brand"><i class="m"></i><div class="word">Kod<b>Usta</b></div></div><div style="height:40px"></div>
+ <h1>Instagram-ınız var.<br><em>Bəs saytınız?</em></h1><div style="height:26px"></div>
+ <p class="sub">Müştəri sizi <b>Google-da</b> axtarır, tapmayanda <b>rəqibinizə</b> gedir. Sayt isə sizin əvəzinizə 7/24 satış edir 👇</p><div style="height:44px"></div>
+ <div class="stage">
+  <div class="ph"><img src="harmoniya.png"></div>
+  <div class="nt n1"><i style="background:#E8F0FE">🔍</i><div><div class="t">Google</div><div class="m">"şirniyyat mağazası bakı" → <span style="color:#1a73e8">sizin sayt</span></div></div><em>indi</em></div>
+  <div class="nt n2"><i style="background:#25D366">💬</i><div><div class="t">WhatsApp · Yeni sifariş</div><div class="m">🛒 Badam 1 kq + lokum qutusu</div></div><em>1 dəq</em></div>
+  <div class="nt n3"><i style="background:#E3E0FF">🌙</i><div><div class="t">Gecə 02:14 · Yeni sifariş</div><div class="m">Siz yatarkən də sayt sifariş qəbul edir</div></div><em>dünən</em></div>
+ </div><div style="height:40px"></div>
+ <div class="price">Sayt <b>150 AZN-dən</b> · 1 il domen və hostinq daxil</div><div style="height:28px"></div>
+ <div class="cta">Mesaja «SAYT» yazın 👇<small>Pulsuz məsləhət · Telefona uyğun dizayn</small></div>
 </div>
 <script>document.querySelectorAll('i.m').forEach(e=>{e.outerHTML=document.getElementById('mark').innerHTML});</script>
 </body></html>

@@ -281,3 +281,25 @@ Maraqlar: Kiçik biznes, Sahibkarlıq, Biznes sahibləri, Facebook səhifə admi
 
 **WhatsApp-a ilk mesaj (müştəri reklama basanda hazır gəlir):**
 > Salam! Sayt hazırlatmaq istəyirəm, ətraflı məlumat verə bilərsiniz?
+
+---
+
+## 10. "Instagram-ınız var. Bəs saytınız?" postu
+- `post-7-instagram-var-sayt.jpg` (1080×1350): Facebook və Instagram-da eyni anda paylaşmaq üçün (Meta Business Suite → Yeni Gönderi)
+
+**Post yazısı:**
+> Instagram səhifəniz var, amma saytınız yoxdur? 🤔
+>
+> Bu gün müştərilərin çoxu məhsulu əvvəlcə Google-da axtarır. Sizi tapmayanda isə saytı olan rəqibinizə gedir.
+>
+> Sayt sizin üçün:
+> 🔍 Google-da görünür
+> 🛒 Sifarişi birbaşa WhatsApp-ınıza göndərir
+> 🌙 Gecə-gündüz, siz yatarkən də satış edir
+> 📱 Telefonda rahat açılır
+>
+> 💰 Qiymətlər 150 AZN-dən, 1 il domen və hostinq daxil
+>
+> 👇 Mesaja «SAYT» yazın, sizə uyğun tarifi pulsuz deyək!
+>
+> #sayt #saytyaratmaq #vebsayt #biznes #onlaynsatış #bakı #azərbaycan #kodusta
