@@ -63,9 +63,11 @@ Söhbətdə `/` yazıb qısayolu seçəndə mətn hazır gəlir.
 
 **`/qiymet`**
 > 💰 Sayt qiymətlərimiz:
-> 🟢 Start — 300 AZN-dən (vizit-kart sayt, əlaqə, xəritə, WhatsApp düyməsi)
-> 🟡 Biznes — 600 AZN-dən (məhsul kataloqu, WhatsApp sifariş səbəti, qalereya, Google-da görünmə)
-> 🔴 Premium — 900 AZN-dən (çoxdilli sayt, idarəetmə paneli)
+> 🔹 Başlanğıc — 150 AZN: 1 səhifəlik sayt, 30 məhsula qədər kataloq, WhatsApp və zəng düyməsi, xəritədə ünvan və iş saatları
+> 🔹 Standart — 300 AZN: tam kataloq (kateqoriyalar, axtarış), səbət, sifariş birbaşa WhatsApp-a, SEO, QR kod
+> 🔹 Premium — 600 AZN: Standart + AZ/RU dil, çatdırılma və saat seçimi, xüsusi funksiyalar
+> 🔹 Biznes — 900 AZN: Premium + idarə paneli, Google Xəritələr profili, 3 ay texniki dəstək
+> ✅ Bütün tariflərə 1 il domen və hostinq daxildir
 > ✅ Hər paketdə telefona uyğun dizayn və 2 pulsuz düzəliş
 > 🎁 İlk 5 müştəriyə 20% endirim!
 
@@ -99,7 +101,7 @@ Söhbətdə `/` yazıb qısayolu seçəndə mətn hazır gəlir.
 WhatsApp Business → Yayım siyahısı (Broadcast). Mesaj yalnız sizin nömrənizi telefonunda yadda saxlayanlara çatır.
 > Salam! 👋 Sizə yeni işim haqqında xəbər vermək istədim.
 > **KodUsta** adı ilə sayt hazırlanması və kompüter xidmətləri göstərirəm:
-> 🌐 Biznes saytları — 300 AZN-dən
+> 🌐 Biznes saytları — 150 AZN-dən
 > 🔧 Windows yazılması, təmizlik, virus, proqram quraşdırma
 >
 > Hazırladığım saytlara buradan baxa bilərsiniz:
@@ -117,9 +119,10 @@ Qiymətlər təklifdir — öz bazarınıza görə dəyişin.
 
 | Xidmət | Qiymət (təklif) | Şəkil |
 |---|---|---|
-| Start — vizit-kart sayt | 300 AZN-dən | `status-2-islerimiz.png` |
-| Biznes — məhsul kataloqu + WhatsApp sifariş | 600 AZN-dən | `harmoniya.png` |
-| Premium — çoxdilli sayt, idarəetmə paneli | 900 AZN-dən | `dentalove.png` |
+| Başlanğıc — 1 səhifəlik sayt | 150 AZN | `status-2-islerimiz.png` |
+| Standart — tam kataloq, səbət, SEO | 300 AZN | `harmoniya.png` |
+| Premium — AZ/RU dil, çatdırılma seçimi | 600 AZN | `dentalove.png` |
+| Biznes — idarə paneli, Google Xəritələr, 3 ay dəstək | 900 AZN | `gunel.png` |
 | Windows yazılması + drayverlər | 25 AZN | `status-3-komputer.png` |
 | Təmizlik və sürətləndirmə | 20 AZN-dən | `status-3-komputer.png` |
 | Virus təmizlənməsi | 20 AZN | `status-3-komputer.png` |
@@ -213,16 +216,12 @@ Storis üçün isə `status-*.png` fayllarından istifadə edin.
 **Şərtlər:** 50% əvvəlcədən, 50% sayt hazır olanda · 2 pulsuz düzəliş · domen ayrıca ödənilir · aylıq dəstək 20–30 AZN
 
 **Post altına yazı:**
-> 💰 Sayt qiymətləri 300 AZN-dən başlayır!
+> 💰 Sayt qiymətləri 150 AZN-dən başlayır!
 >
-> 🟢 Start — 300 AZN-dən
-> Vizit-kart sayt: xidmətlər, əlaqə, xəritə, WhatsApp düyməsi
->
-> 🟡 Biznes — 600 AZN-dən ⭐
-> Məhsul kataloqu, WhatsApp sifariş səbəti, qalereya, Google-da görünmə
->
-> 🔴 Premium — 900 AZN-dən
-> Çoxdilli sayt, idarəetmə paneli
+> 🔹 Başlanğıc — 150 AZN: 1 səhifəlik sayt, 30 məhsula qədər kataloq, WhatsApp və zəng düyməsi, xəritədə ünvan və iş saatları
+> 🔹 Standart — 300 AZN: tam kataloq (kateqoriyalar, axtarış), səbət, sifariş birbaşa WhatsApp-a, SEO, QR kod
+> 🔹 Premium — 600 AZN: Standart + AZ/RU dil, çatdırılma və saat seçimi, xüsusi funksiyalar
+> 🔹 Biznes — 900 AZN: Premium + idarə paneli, Google Xəritələr profili, 3 ay texniki dəstək
 >
 > ✅ Hər paketdə telefona uyğun dizayn və 2 pulsuz düzəliş
 > 🎁 İlk 5 müştəriyə 20% endirim!
@@ -261,14 +260,18 @@ Hamısını **"Əl işlərimiz"** adlı Highlight-a (seçilmiş storis) yığın
 > ✅ WhatsApp-dan birbaşa sifariş
 > ✅ Google-da görünmə
 >
-> 🟢 Start — 300 AZN-dən
-> 🟡 Biznes — 600 AZN-dən
-> 🔴 Premium — 900 AZN-dən
+> 🔹 Başlanğıc — 150 AZN
+> 🔹 Standart — 300 AZN
+> 🔹 Premium — 600 AZN
+> 🔹 Biznes — 900 AZN
+>
+> ✅ Bütün tariflərə 1 il domen və hostinq daxildir
+> ⏱ Sayt 2 həftədən başlayan müddətdə hazır olur
 >
 > 🎁 İlk 5 müştəriyə 20% endirim!
 > 👇 Pulsuz məsləhət üçün WhatsApp-a yazın
 
-**Başlıq (Headline):** Biznesiniz üçün sayt — 300 AZN-dən
+**Başlıq (Headline):** Biznesiniz üçün sayt — 150 AZN-dən
 **Təsvir (Description):** Pulsuz məsləhət · Telefona uyğun dizayn
 
 **Hədəf auditoriya:** Azərbaycan → Bakı + 25 km (Sumqayıt, Xırdalan daxil), yaş 24–55, dillər: Azərbaycan, Rus, Türk.
