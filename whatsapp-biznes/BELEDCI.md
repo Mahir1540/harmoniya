@@ -240,3 +240,41 @@ Ardıcıl paylaşın:
 
 Instagram storisində hər şəklə **"Link" stikeri** əlavə edib həmin saytın linkini qoyun, izləyici saytı özü açıb baxsın.
 Hamısını **"Əl işlərimiz"** adlı Highlight-a (seçilmiş storis) yığın.
+
+---
+
+## 9. Facebook reklamı (sayt tarifləri)
+**Şəkillər:**
+- `reklam-1x1-qiymetler.jpg` (1080×1080): Facebook lenti
+- `post-6-qiymetler.jpg` (1080×1350): lent, 4:5
+- `status-6-qiymetler.png` (1080×1920): storis və Reels
+
+**Məqsəd:** Mesajlar → WhatsApp (reklama basan birbaşa WhatsApp-a yazır)
+**Düymə:** WhatsApp mesajı göndər
+
+**Əsas mətn (Primary text):**
+> Müştəriləriniz sizi internetdə axtarır. Sizi tapa bilirlərmi? 🤔
+>
+> KodUsta olaraq biznesiniz üçün müasir sayt hazırlayırıq:
+> ✅ Telefona tam uyğun dizayn
+> ✅ Məhsul və qiymətləriniz bir yerdə
+> ✅ WhatsApp-dan birbaşa sifariş
+> ✅ Google-da görünmə
+>
+> 🟢 Start — 300 AZN-dən
+> 🟡 Biznes — 600 AZN-dən
+> 🔴 Premium — 900 AZN-dən
+>
+> 🎁 İlk 5 müştəriyə 20% endirim!
+> 👇 Pulsuz məsləhət üçün WhatsApp-a yazın
+
+**Başlıq (Headline):** Biznesiniz üçün sayt — 300 AZN-dən
+**Təsvir (Description):** Pulsuz məsləhət · Telefona uyğun dizayn
+
+**Hədəf auditoriya:** Azərbaycan → Bakı + 25 km (Sumqayıt, Xırdalan daxil), yaş 24–55, dillər: Azərbaycan, Rus, Türk.
+Maraqlar: Kiçik biznes, Sahibkarlıq, Biznes sahibləri, Facebook səhifə adminləri, Onlayn alış-veriş, Restoranlar, Gözəllik salonları.
+
+**Büdcə:** ilk test üçün gündə 5–7 AZN, 7 gün. 3–4 gündən sonra mesaj gəlmirsə, şəkli və ya mətni dəyişin.
+
+**WhatsApp-a ilk mesaj (müştəri reklama basanda hazır gəlir):**
+> Salam! Sayt hazırlatmaq istəyirəm, ətraflı məlumat verə bilərsiniz?

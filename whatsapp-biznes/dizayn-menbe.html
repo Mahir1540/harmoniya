@@ -85,6 +85,21 @@ ul.list li i.a{background:var(--amber)}
 .hw .count{position:absolute;top:128px;right:90px;font-size:34px;font-weight:700;color:#A9BEDF}
 .hw .kind{font-size:40px;color:#C3D3EE;font-weight:500;position:relative}
 .hw .feat{grid-template-columns:1fr 1fr}
+#ad1{width:1080px;height:1080px;padding:64px 72px;display:flex;flex-direction:column;--ll:0px;--lw:600px;--bz:10px;--pr:0px;--pw:165px}
+#ad1 .brand svg{width:80px}#ad1 .brand .word{font-size:42px}
+#ad1 .row{display:flex;gap:40px;align-items:center;position:relative;flex:none}
+#ad1 .row .txt{flex:1}
+#ad1 h1{font-size:78px;line-height:1.02}
+#ad1 .from{font-size:40px;font-weight:700;color:#C3D3EE;margin-top:18px}
+#ad1 .from b{color:var(--amber);font-size:64px;font-weight:800}
+#ad1 .mock{width:440px;flex:none}
+#ad1 .prices{display:flex;gap:16px;position:relative}
+#ad1 .prices div{flex:1;background:rgba(255,255,255,.05);border:2px solid rgba(255,255,255,.1);border-radius:22px;padding:18px 10px;text-align:center}
+#ad1 .prices div.hot{border:3px solid var(--teal);background:rgba(31,214,196,.12)}
+#ad1 .prices span{display:block;font-size:28px;font-weight:700;color:#C3D3EE}
+#ad1 .prices strong{display:block;font-size:52px;font-weight:800;color:var(--amber);margin-top:4px}
+#ad1 .prices small{font-size:22px;color:#A9BEDF;font-weight:600}
+#ad1 .cta{font-size:40px;padding:26px;border-radius:26px}#ad1 .cta small{font-size:26px}
 </style></head><body>
 <template id="mark"><svg viewBox="0 0 200 180" xmlns="http://www.w3.org/2000/svg">
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5BF2E3"/><stop offset="1" stop-color="#14B3E6"/></linearGradient></defs>
@@ -270,6 +285,16 @@ ul.list li i.a{background:var(--amber)}
  <div class="mock"><div class="laptop"><div class="scr"><img src="gunel-desktop.png"></div><div class="base"></div></div><div class="mphone"><img src="gunel.png"></div></div><div class="gap"></div>
  <div class="feat"><div><b>↔️</b>Əvvəl / sonra slayderi</div><div><b>⭐</b>Pasiyent rəyləri</div><div><b>🎬</b>Videolar</div><div><b>🦷</b>Xidmətlər</div><div><b>💬</b>WhatsApp ilə yazın</div><div><b>📱</b>Telefona uyğun</div></div>
  <div class="cta">Sizə də belə sayt? 🚀<small>WhatsApp-a yazın · 300 AZN-dən</small></div>
+</div>
+<div id="ad1" class="art bg grid">
+ <div class="brand"><i class="m"></i><div class="word">Kod<b>Usta</b></div></div><div style="height:36px"></div>
+ <div class="row"><div class="txt"><h1>Biznesiniz üçün <em>sayt</em></h1><div class="from"><b>300 AZN</b>-dən</div></div>
+ <div class="mock"><div class="laptop" style="width:400px"><div class="scr"><img src="harmoniya-desktop.png"></div><div class="base"></div></div><div class="mphone" style="width:120px;border-width:6px;border-radius:22px"><img src="dentalove.png"></div></div></div>
+ <div style="height:44px"></div>
+ <div class="prices"><div><span>🟢 Start</span><strong>300</strong><small>AZN-dən</small></div><div class="hot"><span>🟡 Biznes</span><strong>600</strong><small>AZN-dən</small></div><div><span>🔴 Premium</span><strong>900</strong><small>AZN-dən</small></div></div>
+ <div style="height:26px"></div>
+ <div class="gift" style="--gf:30px">🎁 İlk 5 müştəriyə 20% endirim</div>
+ <div class="cta">WhatsApp-a yazın 💬<small>Pulsuz məsləhət · Telefona uyğun dizayn</small></div>
 </div>
 <script>document.querySelectorAll('i.m').forEach(e=>{e.outerHTML=document.getElementById('mark').innerHTML});</script>
 </body></html>
